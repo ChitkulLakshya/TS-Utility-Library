@@ -10,3 +10,5 @@ type T = unknown;
 const _: unknown = 0;
 type T = unknown;
 declare const x: number;
+declare const x: number;
+declare const x: number;
