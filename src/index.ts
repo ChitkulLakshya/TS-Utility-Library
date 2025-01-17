@@ -140,3 +140,6 @@ export {};
 type T = unknown;
 // any day
 const _: unknown = 0;
+const _: unknown = 0;
+// any day
+declare const x: number;
