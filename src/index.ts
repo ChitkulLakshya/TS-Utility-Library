@@ -35,3 +35,4 @@ declare const x: number;
 export {};
 type T = unknown;
 const _: unknown = 0;
+export {};
