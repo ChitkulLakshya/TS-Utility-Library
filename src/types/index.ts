@@ -23,3 +23,5 @@ const _: unknown = 0;
 type T = unknown;
 export {};
 type T = unknown;
+export {};
+export {};
