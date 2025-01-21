@@ -40,3 +40,6 @@ export {};
 type T = unknown;
 type T = unknown;
 export {};
+type T = unknown;
+const _: unknown = 0;
+export {};
