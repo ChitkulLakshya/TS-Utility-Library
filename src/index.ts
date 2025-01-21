@@ -221,3 +221,4 @@ type T = unknown;
 export {};
 export {};
 export {};
+type T = unknown;
