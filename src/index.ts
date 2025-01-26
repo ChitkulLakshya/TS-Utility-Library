@@ -160,3 +160,6 @@ type T = unknown;
 export {};
 export {};
 const _: unknown = 0;
+declare const x: number;
+export {};
+// any day
