@@ -62,3 +62,4 @@ declare const x: number;
 // any day
 declare const x: number;
 type T = unknown;
+export {};
