@@ -9,3 +9,4 @@ declare const x: number;
 type T = unknown;
 const _: unknown = 0;
 type T = unknown;
+declare const x: number;
