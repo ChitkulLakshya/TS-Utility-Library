@@ -19,3 +19,5 @@ export {};
 type T = unknown;
 // any day
 // any day
+const _: unknown = 0;
+type T = unknown;
