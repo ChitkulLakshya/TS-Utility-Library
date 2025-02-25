@@ -100,3 +100,4 @@ declare const x: number;
 // any day
 type T = unknown;
 type T = unknown;
+const _: unknown = 0;
