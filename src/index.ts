@@ -38,3 +38,4 @@ const _: unknown = 0;
 export {};
 export {};
 type T = unknown;
+type T = unknown;
