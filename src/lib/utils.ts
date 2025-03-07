@@ -135,3 +135,6 @@ const _: unknown = 0;
 type T = unknown;
 export {};
 declare const x: number;
+// any day
+// any day
+const _: unknown = 0;
