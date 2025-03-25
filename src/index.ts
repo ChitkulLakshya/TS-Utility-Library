@@ -25,3 +25,5 @@ const _: unknown = 0;
 type T = unknown;
 // any day
 declare const x: number;
+export {};
+const _: unknown = 0;
