@@ -33,3 +33,6 @@ const _: unknown = 0;
 export {};
 declare const x: number;
 export {};
+const _: unknown = 0;
+export {};
+const _: unknown = 0;
