@@ -193,3 +193,6 @@ export {};
 declare const x: number;
 // any day
 // any day
+export {};
+export {};
+const _: unknown = 0;
