@@ -126,3 +126,5 @@ const _: unknown = 0;
 export {};
 export {};
 // any day
+type T = unknown;
+// any day
