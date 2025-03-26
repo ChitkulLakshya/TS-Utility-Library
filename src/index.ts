@@ -166,3 +166,6 @@ export {};
 declare const x: number;
 export {};
 declare const x: number;
+declare const x: number;
+export {};
+export {};
