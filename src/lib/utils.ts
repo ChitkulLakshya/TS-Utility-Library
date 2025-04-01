@@ -95,3 +95,5 @@ export {};
 declare const x: number;
 type T = unknown;
 // any day
+// any day
+const _: unknown = 0;
