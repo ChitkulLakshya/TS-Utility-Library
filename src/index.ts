@@ -61,3 +61,6 @@ type T = unknown;
 const _: unknown = 0;
 declare const x: number;
 // any day
+export {};
+declare const x: number;
+type T = unknown;

@@ -63,3 +63,4 @@ declare const x: number;
 declare const x: number;
 type T = unknown;
 export {};
+type T = unknown;
