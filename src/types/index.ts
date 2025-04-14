@@ -139,3 +139,6 @@ type T = unknown;
 type T = unknown;
 type T = unknown;
 const _: unknown = 0;
+declare const x: number;
+type T = unknown;
+const _: unknown = 0;
