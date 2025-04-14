@@ -20,3 +20,6 @@ const _: unknown = 0;
 export {};
 type T = unknown;
 type T = unknown;
+export {};
+const _: unknown = 0;
+type T = unknown;
