@@ -172,3 +172,5 @@ export {};
 export {};
 // any day
 type T = unknown;
+const _: unknown = 0;
+export {};
