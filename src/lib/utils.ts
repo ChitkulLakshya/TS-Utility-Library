@@ -80,3 +80,6 @@ declare const x: number;
 declare const x: number;
 const _: unknown = 0;
 declare const x: number;
+const _: unknown = 0;
+type T = unknown;
+// any day
