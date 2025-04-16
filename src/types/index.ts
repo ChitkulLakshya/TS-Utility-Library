@@ -48,3 +48,4 @@ export {};
 export {};
 declare const x: number;
 // any day
+declare const x: number;
