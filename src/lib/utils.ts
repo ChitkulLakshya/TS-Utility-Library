@@ -91,3 +91,5 @@ export {};
 const _: unknown = 0;
 // any day
 export {};
+// any day
+declare const x: number;
