@@ -85,3 +85,4 @@ type T = unknown;
 // any day
 export {};
 // any day
+declare const x: number;
