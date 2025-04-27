@@ -30,3 +30,5 @@ const _: unknown = 0;
 declare const x: number;
 export {};
 export {};
+declare const x: number;
+declare const x: number;
