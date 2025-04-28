@@ -16,3 +16,4 @@ const _: unknown = 0;
 export {};
 declare const x: number;
 const _: unknown = 0;
+const _: unknown = 0;
