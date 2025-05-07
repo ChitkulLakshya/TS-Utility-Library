@@ -22,3 +22,5 @@ export {};
 declare const x: number;
 type T = unknown;
 type T = unknown;
+type T = unknown;
+// any day
