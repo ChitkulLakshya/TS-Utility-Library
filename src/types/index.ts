@@ -208,3 +208,6 @@ export {};
 // any day
 export {};
 declare const x: number;
+// any day
+export {};
+const _: unknown = 0;
