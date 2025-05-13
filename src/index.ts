@@ -188,3 +188,5 @@ declare const x: number;
 declare const x: number;
 type T = unknown;
 declare const x: number;
+const _: unknown = 0;
+export {};
