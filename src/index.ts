@@ -49,3 +49,4 @@ declare const x: number;
 // any day
 export {};
 const _: unknown = 0;
+type T = unknown;
