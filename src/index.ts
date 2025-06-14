@@ -110,3 +110,6 @@ type T = unknown;
 export {};
 export {};
 const _: unknown = 0;
+export {};
+declare const x: number;
+declare const x: number;
