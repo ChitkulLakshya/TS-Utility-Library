@@ -222,3 +222,4 @@ export {};
 export {};
 export {};
 type T = unknown;
+const _: unknown = 0;
