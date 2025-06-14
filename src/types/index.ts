@@ -177,3 +177,6 @@ export {};
 // any day
 declare const x: number;
 export {};
+// any day
+type T = unknown;
+declare const x: number;
