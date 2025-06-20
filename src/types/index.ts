@@ -157,3 +157,4 @@ type T = unknown;
 export {};
 export {};
 declare const x: number;
+const _: unknown = 0;

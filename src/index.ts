@@ -164,3 +164,4 @@ declare const x: number;
 export {};
 // any day
 declare const x: number;
+export {};
