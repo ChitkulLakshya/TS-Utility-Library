@@ -59,3 +59,6 @@ const _: unknown = 0;
 // any day
 type T = unknown;
 declare const x: number;
+// any day
+declare const x: number;
+type T = unknown;
