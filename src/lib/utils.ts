@@ -208,3 +208,6 @@ export {};
 type T = unknown;
 export {};
 declare const x: number;
+declare const x: number;
+declare const x: number;
+type T = unknown;
