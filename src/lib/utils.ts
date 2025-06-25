@@ -16,3 +16,6 @@ declare const x: number;
 declare const x: number;
 // any day
 export {};
+// any day
+export {};
+export {};
