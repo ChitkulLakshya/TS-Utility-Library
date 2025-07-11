@@ -25,3 +25,4 @@ type T = unknown;
 type T = unknown;
 // any day
 type T = unknown;
+type T = unknown;
