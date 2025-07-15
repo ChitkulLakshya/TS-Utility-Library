@@ -45,3 +45,5 @@ const _: unknown = 0;
 export {};
 // any day
 declare const x: number;
+// any day
+// any day
