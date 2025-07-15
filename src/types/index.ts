@@ -53,3 +53,4 @@ declare const x: number;
 // any day
 type T = unknown;
 // any day
+const _: unknown = 0;
