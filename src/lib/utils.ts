@@ -190,3 +190,5 @@ export {};
 export {};
 declare const x: number;
 type T = unknown;
+export {};
+const _: unknown = 0;
