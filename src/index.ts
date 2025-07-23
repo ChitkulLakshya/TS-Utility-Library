@@ -190,3 +190,6 @@ type T = unknown;
 declare const x: number;
 const _: unknown = 0;
 export {};
+type T = unknown;
+declare const x: number;
+// any day
