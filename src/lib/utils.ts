@@ -60,3 +60,4 @@ type T = unknown;
 export {};
 declare const x: number;
 export {};
+export {};
