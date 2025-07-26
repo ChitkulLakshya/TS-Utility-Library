@@ -136,3 +136,5 @@ type T = unknown;
 const _: unknown = 0;
 // any day
 type T = unknown;
+type T = unknown;
+type T = unknown;
