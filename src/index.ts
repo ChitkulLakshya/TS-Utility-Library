@@ -55,3 +55,6 @@ const _: unknown = 0;
 const _: unknown = 0;
 // any day
 export {};
+declare const x: number;
+export {};
+type T = unknown;
