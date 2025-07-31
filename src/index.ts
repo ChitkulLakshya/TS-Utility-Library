@@ -163,3 +163,4 @@ const _: unknown = 0;
 declare const x: number;
 export {};
 // any day
+declare const x: number;

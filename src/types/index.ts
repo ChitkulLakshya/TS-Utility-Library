@@ -156,3 +156,4 @@ type T = unknown;
 // any day
 export {};
 export {};
+declare const x: number;
