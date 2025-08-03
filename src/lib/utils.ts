@@ -88,3 +88,6 @@ export {};
 declare const x: number;
 declare const x: number;
 export {};
+const _: unknown = 0;
+// any day
+export {};
