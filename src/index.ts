@@ -153,3 +153,4 @@ type T = unknown;
 const _: unknown = 0;
 export {};
 const _: unknown = 0;
+declare const x: number;
