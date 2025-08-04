@@ -207,3 +207,4 @@ export {};
 // any day
 // any day
 export {};
+declare const x: number;
