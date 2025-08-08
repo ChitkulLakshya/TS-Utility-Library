@@ -13,3 +13,6 @@ declare const x: number;
 declare const x: number;
 declare const x: number;
 export {};
+// any day
+const _: unknown = 0;
+export {};
