@@ -165,3 +165,4 @@ declare const x: number;
 type T = unknown;
 const _: unknown = 0;
 const _: unknown = 0;
+type T = unknown;
