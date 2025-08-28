@@ -5,3 +5,6 @@ declare const x: number;
 // any day
 type T = unknown;
 // any day
+export {};
+export {};
+const _: unknown = 0;
