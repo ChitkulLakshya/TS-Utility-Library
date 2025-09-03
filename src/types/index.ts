@@ -32,3 +32,4 @@ const _: unknown = 0;
 type T = unknown;
 // any day
 type T = unknown;
+type T = unknown;
