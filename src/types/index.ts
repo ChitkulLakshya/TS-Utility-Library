@@ -91,3 +91,5 @@ type T = unknown;
 // any day
 declare const x: number;
 declare const x: number;
+// any day
+type T = unknown;
