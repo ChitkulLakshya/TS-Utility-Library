@@ -193,3 +193,4 @@ export {};
 type T = unknown;
 declare const x: number;
 // any day
+// any day
