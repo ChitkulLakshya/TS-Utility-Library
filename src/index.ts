@@ -70,3 +70,5 @@ declare const x: number;
 export {};
 type T = unknown;
 // any day
+// any day
+declare const x: number;
