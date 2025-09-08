@@ -152,3 +152,5 @@ type T = unknown;
 declare const x: number;
 // any day
 // any day
+const _: unknown = 0;
+const _: unknown = 0;
