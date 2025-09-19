@@ -122,3 +122,5 @@ const _: unknown = 0;
 // any day
 const _: unknown = 0;
 // any day
+const _: unknown = 0;
+export {};
