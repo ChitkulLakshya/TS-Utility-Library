@@ -108,3 +108,5 @@ declare const x: number;
 // any day
 type T = unknown;
 export {};
+export {};
+const _: unknown = 0;
