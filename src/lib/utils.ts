@@ -40,3 +40,6 @@ const _: unknown = 0;
 export {};
 // any day
 export {};
+export {};
+type T = unknown;
+declare const x: number;
