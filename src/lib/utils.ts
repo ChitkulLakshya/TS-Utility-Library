@@ -4,3 +4,4 @@ export {};
 export {};
 // any day
 // any day
+declare const x: number;
